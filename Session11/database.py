@@ -1,7 +1,7 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 
-DB_URL = "mysql+pymysql://root:Datnt310827!@localhost:3306/parking_db"
+DB_URL = "mysql+pymysql://root:123456$@localhost:3306/parking_db"
 
 engine = create_engine(DB_URL)
 LocalSession = sessionmaker(
